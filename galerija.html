@@ -1,0 +1,258 @@
+﻿<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Galerija radova - YU DENT PDR servis. Primeri uspešnih popravki za Audi, BMW, Mercedes, VW i mnoge druge marke.">
+    <title>Galerija | YU DENT - PDR Servis</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="inner-page">
+    <!-- PAGE TRANSITION -->
+    <div class="page-transition">
+        <div class="transition-panel"></div>
+        <div class="transition-panel"></div>
+        <div class="transition-panel"></div>
+        <div class="transition-panel"></div>
+        <div class="transition-logo">YU<span>DENT</span></div>
+    </div>
+
+    <!-- NAV -->
+    <nav id="navbar">
+        <a href="index.html" class="logo" data-page style="text-decoration:none;color:inherit">
+            <div class="logo-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2">
+                    <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                    <path d="M2 17l10 5 10-5"/>
+                    <path d="M2 12l10 5 10-5"/>
+                </svg>
+            </div>
+            YU<span>DENT</span>
+        </a>
+        <div class="nav-links">
+            <a href="index.html" data-page data-i18n="nav-home">Početna</a>
+            <a href="o-nama.html" data-page data-i18n="nav-about">O Nama</a>
+            <a href="usluge.html" data-page data-i18n="nav-services">Usluge</a>
+            <a href="galerija.html" data-page data-i18n="nav-gallery">Galerija</a>
+            <a href="proces.html" data-page data-i18n="nav-process">Proces</a>
+            <a href="kontakt.html" data-page data-i18n="nav-contact">Kontakt</a>
+            <a href="trening.html" data-page data-i18n="nav-training">Trening</a>
+        </div>
+        <div class="lang-switcher">
+            <button class="lang-btn active" data-lang="sr" title="Srpski"><img src="slike/srbflag.webp" alt="SR"></button>
+            <button class="lang-btn" data-lang="en" title="English"><img src="slike/ukflag.webp" alt="EN"></button>
+            <button class="lang-btn" data-lang="fr" title="Français"><img src="slike/franceflag.webp" alt="FR"></button>
+            <button class="lang-btn" data-lang="it" title="Italiano"><img src="slike/italyflag.webp" alt="IT"></button>
+            <button class="lang-btn" data-lang="de" title="Deutsch"><img src="slike/germanyflag.webp" alt="DE"></button>
+        </div>
+        <a href="kontakt.html" class="nav-cta" data-page data-i18n="nav-cta">Zakaži Termin</a>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="index.html" data-page data-i18n="nav-home">Početna</a>
+        <a href="o-nama.html" data-page data-i18n="nav-about">O Nama</a>
+        <a href="usluge.html" data-page data-i18n="nav-services">Usluge</a>
+        <a href="galerija.html" data-page data-i18n="nav-gallery">Galerija</a>
+        <a href="proces.html" data-page data-i18n="nav-process">Proces</a>
+        <a href="kontakt.html" data-page data-i18n="nav-contact">Kontakt</a>
+        <a href="trening.html" data-page data-i18n="nav-training">Trening</a>
+    </div>
+
+    <!-- PAGE HEADER -->
+    <div class="page-header">
+        <h1 data-i18n-html="ph-title-gallery">Naši <em>Radovi</em></h1>
+        <p class="subtitle" data-i18n="ph-sub-gallery">Izaberite marku automobila da vidite primere naših uspešnih popravki</p>
+        <div class="breadcrumb">
+            <a href="index.html" data-page data-i18n="nav-home">Početna</a>
+            <span class="sep">›</span>
+            <span data-i18n="nav-gallery">Galerija</span>
+        </div>
+    </div>
+
+    <!-- GALERIJA -->
+    <section id="galerija">
+        <div class="section-header">
+            <span class="section-label" data-i18n="label-portfolio">Portfolio</span>
+            <h2 class="section-title" data-i18n="title-gallery">Galerija Radova</h2>
+            <p class="section-desc" data-i18n="gallery-desc">Izaberite marku automobila da vidite primere naših uspešnih popravki.</p>
+        </div>
+        <div class="brands-grid">
+            <div class="brand-card reveal" data-brand="audi">
+                <div class="brand-letter">A</div>
+                <div class="brand-name">Audi</div>
+                <div class="brand-count">4 <span data-i18n="photos-few">fotografije</span></div>
+            </div>
+            <div class="brand-card reveal" data-brand="dacia">
+                <div class="brand-letter">D</div>
+                <div class="brand-name">Dacia</div>
+                <div class="brand-count">2 <span data-i18n="photos-few">fotografije</span></div>
+            </div>
+            <div class="brand-card reveal" data-brand="fiat">
+                <div class="brand-letter">F</div>
+                <div class="brand-name">Fiat</div>
+                <div class="brand-count">6 <span data-i18n="photos-many">fotografija</span></div>
+            </div>
+            <div class="brand-card reveal" data-brand="ford">
+                <div class="brand-letter">F</div>
+                <div class="brand-name">Ford</div>
+                <div class="brand-count">4 <span data-i18n="photos-few">fotografije</span></div>
+            </div>
+            <div class="brand-card reveal" data-brand="honda">
+                <div class="brand-letter">H</div>
+                <div class="brand-name">Honda</div>
+                <div class="brand-count">4 <span data-i18n="photos-few">fotografije</span></div>
+            </div>
+            <div class="brand-card reveal" data-brand="hyundai">
+                <div class="brand-letter">H</div>
+                <div class="brand-name">Hyundai</div>
+                <div class="brand-count">3 <span data-i18n="photos-few">fotografije</span></div>
+            </div>
+            <div class="brand-card reveal" data-brand="kia">
+                <div class="brand-letter">K</div>
+                <div class="brand-name">Kia</div>
+                <div class="brand-count">4 <span data-i18n="photos-few">fotografije</span></div>
+            </div>
+            <div class="brand-card reveal" data-brand="mazda">
+                <div class="brand-letter">M</div>
+                <div class="brand-name">Mazda</div>
+                <div class="brand-count">2 <span data-i18n="photos-few">fotografije</span></div>
+            </div>
+            <div class="brand-card reveal" data-brand="mercedes">
+                <div class="brand-letter">M</div>
+                <div class="brand-name">Mercedes</div>
+                <div class="brand-count">4 <span data-i18n="photos-few">fotografije</span></div>
+            </div>
+            <div class="brand-card reveal" data-brand="mitsubishi">
+                <div class="brand-letter">M</div>
+                <div class="brand-name">Mitsubishi</div>
+                <div class="brand-count">4 <span data-i18n="photos-few">fotografije</span></div>
+            </div>
+            <div class="brand-card reveal" data-brand="nissan">
+                <div class="brand-letter">N</div>
+                <div class="brand-name">Nissan</div>
+                <div class="brand-count">4 <span data-i18n="photos-few">fotografije</span></div>
+            </div>
+            <div class="brand-card reveal" data-brand="opel">
+                <div class="brand-letter">O</div>
+                <div class="brand-name">Opel</div>
+                <div class="brand-count">4 <span data-i18n="photos-few">fotografije</span></div>
+            </div>
+            <div class="brand-card reveal" data-brand="peugeot">
+                <div class="brand-letter">P</div>
+                <div class="brand-name">Peugeot</div>
+                <div class="brand-count">3 <span data-i18n="photos-few">fotografije</span></div>
+            </div>
+            <div class="brand-card reveal" data-brand="renault">
+                <div class="brand-letter">R</div>
+                <div class="brand-name">Renault</div>
+                <div class="brand-count">4 <span data-i18n="photos-few">fotografije</span></div>
+            </div>
+            <div class="brand-card reveal" data-brand="suzuki">
+                <div class="brand-letter">S</div>
+                <div class="brand-name">Suzuki</div>
+                <div class="brand-count">4 <span data-i18n="photos-few">fotografije</span></div>
+            </div>
+            <div class="brand-card reveal" data-brand="volkswagen">
+                <div class="brand-letter">V</div>
+                <div class="brand-name">Volkswagen</div>
+                <div class="brand-count">3 <span data-i18n="photos-few">fotografije</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY MODAL -->
+    <div class="gallery-modal" id="galleryModal">
+        <div class="modal-header">
+            <h3 class="modal-title"><span id="modalBrandName">Audi</span> <span data-i18n="gallery-suffix">– Galerija</span></h3>
+            <button class="modal-close" id="modalClose">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+        <div class="modal-content">
+            <div class="modal-gallery" id="modalGallery"></div>
+        </div>
+    </div>
+
+    <!-- LIGHTBOX -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+        </button>
+        <button class="lightbox-nav lightbox-prev" id="lightboxPrev">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+        </button>
+        <img src="" alt="Lightbox image" id="lightboxImage">
+        <button class="lightbox-nav lightbox-next" id="lightboxNext">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+        </button>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo">YU<span>DENT</span></div>
+                <p data-i18n="footer-brand-desc">Profesionalni PDR servis za ispravljanje oštećenja na karoseriji bez farbanja. Kvalitet i pouzdanost od 2010. godine.</p>
+            </div>
+            <div class="footer-links">
+                <h4 data-i18n="footer-links">LINKOVI</h4>
+                <a href="index.html" data-page data-i18n="nav-home">Početna</a>
+                <a href="o-nama.html" data-page data-i18n="nav-about">O Nama</a>
+                <a href="usluge.html" data-page data-i18n="nav-services">Usluge</a>
+                <a href="galerija.html" data-page data-i18n="nav-gallery">Galerija</a>
+                <a href="kontakt.html" data-page data-i18n="nav-contact">Kontakt</a>
+            </div>
+            <div class="footer-links">
+                <h4 data-i18n="footer-services">USLUGE</h4>
+                <a href="usluge.html" data-page data-i18n="svc1-title">Popravka Štete Od Grada</a>
+                <a href="usluge.html" data-page data-i18n="svc2-title">Ispravljanje Udubljenja</a>
+                <a href="usluge.html" data-page data-i18n="svc3-title">PDR Tehnika</a>
+                <a href="usluge.html" data-page data-i18n="svc7-title">Mobilni Servis</a>
+            </div>
+            <div class="footer-links">
+                <h4 data-i18n="footer-contact-title">KONTAKT</h4>
+                <a href="tel:+381691817117">+381 69 18 17 117</a>
+                <a href="mailto:yu_dent@yahoo.com">yu_dent@yahoo.com</a>
+                <a href="#">Sremska Mitrovica</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-i18n="footer-copyright">© 2026 YU DENT. Sva prava zadržana. | Izrađeno sa ❤️ za savršene automobile</p>
+        </div>
+    </footer>
+
+    <!-- FLOATING BUTTONS -->
+    <div class="floating-buttons">
+        <a href="https://wa.me/381691817117" class="float-btn whatsapp" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        </a>
+        <a href="tel:+381691817117" class="float-btn phone" aria-label="Pozovi">
+            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </a>
+    </div>
+
+    <script src="translations.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+

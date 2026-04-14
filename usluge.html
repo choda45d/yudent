@@ -1,0 +1,228 @@
+﻿<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Usluge - YU DENT PDR servis. Popravka štete od grada, ispravljanje udubljenja, PDR tehnika, mobilni servis.">
+    <title>Usluge | YU DENT - PDR Servis</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="inner-page">
+    <!-- PAGE TRANSITION -->
+    <div class="page-transition">
+        <div class="transition-panel"></div>
+        <div class="transition-panel"></div>
+        <div class="transition-panel"></div>
+        <div class="transition-panel"></div>
+        <div class="transition-logo">YU<span>DENT</span></div>
+    </div>
+
+    <!-- NAV -->
+    <nav id="navbar">
+        <a href="index.html" class="logo" data-page style="text-decoration:none;color:inherit">
+            <div class="logo-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2">
+                    <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                    <path d="M2 17l10 5 10-5"/>
+                    <path d="M2 12l10 5 10-5"/>
+                </svg>
+            </div>
+            YU<span>DENT</span>
+        </a>
+        <div class="nav-links">
+            <a href="index.html" data-page data-i18n="nav-home">Početna</a>
+            <a href="o-nama.html" data-page data-i18n="nav-about">O Nama</a>
+            <a href="usluge.html" data-page data-i18n="nav-services">Usluge</a>
+            <a href="galerija.html" data-page data-i18n="nav-gallery">Galerija</a>
+            <a href="proces.html" data-page data-i18n="nav-process">Proces</a>
+            <a href="kontakt.html" data-page data-i18n="nav-contact">Kontakt</a>
+            <a href="trening.html" data-page data-i18n="nav-training">Trening</a>
+        </div>
+        <div class="lang-switcher">
+            <button class="lang-btn active" data-lang="sr" title="Srpski"><img src="slike/srbflag.webp" alt="SR"></button>
+            <button class="lang-btn" data-lang="en" title="English"><img src="slike/ukflag.webp" alt="EN"></button>
+            <button class="lang-btn" data-lang="fr" title="Français"><img src="slike/franceflag.webp" alt="FR"></button>
+            <button class="lang-btn" data-lang="it" title="Italiano"><img src="slike/italyflag.webp" alt="IT"></button>
+            <button class="lang-btn" data-lang="de" title="Deutsch"><img src="slike/germanyflag.webp" alt="DE"></button>
+        </div>
+        <a href="kontakt.html" class="nav-cta" data-page data-i18n="nav-cta">Zakaži Termin</a>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="index.html" data-page data-i18n="nav-home">Početna</a>
+        <a href="o-nama.html" data-page data-i18n="nav-about">O Nama</a>
+        <a href="usluge.html" data-page data-i18n="nav-services">Usluge</a>
+        <a href="galerija.html" data-page data-i18n="nav-gallery">Galerija</a>
+        <a href="proces.html" data-page data-i18n="nav-process">Proces</a>
+        <a href="kontakt.html" data-page data-i18n="nav-contact">Kontakt</a>
+        <a href="trening.html" data-page data-i18n="nav-training">Trening</a>
+    </div>
+
+    <!-- PAGE HEADER -->
+    <div class="page-header">
+        <h1 data-i18n-html="ph-title-services">Naše <em>Usluge</em></h1>
+        <p class="subtitle" data-i18n="ph-sub-services">Kompletna PDR rešenja za vaše vozilo</p>
+        <div class="breadcrumb">
+            <a href="index.html" data-page data-i18n="nav-home">Početna</a>
+            <span class="sep">›</span>
+            <span data-i18n="nav-services">Usluge</span>
+        </div>
+    </div>
+
+    <!-- USLUGE -->
+    <section id="usluge">
+        <div class="section-header">
+            <span class="section-label" data-i18n="label-what-we-do">Šta Radimo</span>
+            <h2 class="section-title" data-i18n="title-all-services">Sve Naše Usluge</h2>
+            <p class="section-desc" data-i18n="services-desc">Specijalizovani smo za ispravljanje svih vrsta udubljenja i oštećenja na karoseriji bez potrebe za farbanjem.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card reveal">
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
+                    </svg>
+                </div>
+                <h3 class="service-title" data-i18n="svc1-title">Popravka Štete Od Grada</h3>
+                <p class="service-desc" data-i18n="svc1-desc-long">Brzo i efikasno uklanjamo sve tragove grada sa vašeg vozila. Vraćamo originalni izgled bez ikakvih tragova popravke. Radimo na svim delovima karoserije — krovu, haubi, krilu, vratima i gepeku.</p>
+            </div>
+            <div class="service-card reveal">
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="10"/>
+                        <path d="M12 8v8M8 12h8"/>
+                    </svg>
+                </div>
+                <h3 class="service-title" data-i18n="svc2-title">Ispravljanje Udubljenja</h3>
+                <p class="service-desc" data-i18n="svc2-desc-long">Profesionalno ispravljamo udubljenja nastala na parkinzima, od vrata drugih vozila i sličnih situacija. Svako udubljenje je drugačije — koristimo pravi alat za pravi posao.</p>
+            </div>
+            <div class="service-card reveal">
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                    </svg>
+                </div>
+                <h3 class="service-title" data-i18n="svc3-title">PDR Tehnika</h3>
+                <p class="service-desc" data-i18n="svc3-desc-long">Koristimo najsavremenije PDR (Paintless Dent Repair) alate i tehnike za savršene rezultate svaki put. Bez boje, bez špalira — samo čista veština i preciznost.</p>
+            </div>
+            <div class="service-card reveal">
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24">
+                        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                        <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                    </svg>
+                </div>
+                <h3 class="service-title" data-i18n="svc4-title">Očuvanje Originalne Boje</h3>
+                <p class="service-desc" data-i18n="svc4-desc">Zadržavamo fabričku boju vašeg vozila što čuva njegovu vrednost i garantuje dugotrajan rezultat. Originalna boja znači veću vrednost vozila pri prodaji.</p>
+            </div>
+            <div class="service-card reveal">
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="10"/>
+                        <polyline points="12 6 12 12 16 14"/>
+                    </svg>
+                </div>
+                <h3 class="service-title" data-i18n="svc5-title">Brza Usluga</h3>
+                <p class="service-desc" data-i18n="svc5-desc">Većina popravki se završava u roku od nekoliko sati. Vaš automobil je spreman istog dana. Nema dugog čekanja, nema rent-a-cara — vaš auto je brzo nazad u vašim rukama.</p>
+            </div>
+            <div class="service-card reveal">
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                        <circle cx="12" cy="10" r="3"/>
+                    </svg>
+                </div>
+                <h3 class="service-title" data-i18n="svc7-title">Mobilni Servis</h3>
+                <p class="service-desc" data-i18n="svc7-desc">Dolazimo direktno kod vas — na posao, kući ili bilo gde u Sremskoj Mitrovici i okolini. Uštedite vreme i trud, mi dolazimo do vas.</p>
+            </div>
+            <div class="service-card reveal">
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                    </svg>
+                </div>
+                <h3 class="service-title" data-i18n="svc6-title">Garancija Na Rad</h3>
+                <p class="service-desc" data-i18n="svc6-desc-long">Dajemo punu garanciju na sve naše usluge. Vaše zadovoljstvo je naš prioritet — ako niste zadovoljni, pronalazimo rešenje zajedno.</p>
+            </div>
+            <div class="service-card reveal">
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24">
+                        <line x1="12" y1="1" x2="12" y2="23"/>
+                        <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                    </svg>
+                </div>
+                <h3 class="service-title" data-i18n="svc8-title">Besplatna Procena</h3>
+                <p class="service-desc" data-i18n="svc8-desc">Pre svakog posla dajemo vam tačnu cenu bez ikakvih obaveza. Pošaljite nam slike oštećenja i dobijte procenu još danas — telefonom ili WhatsApp-om.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section style="background:var(--dark);padding:80px 5%;text-align:center;color:#fff">
+        <div class="section-header" style="margin-bottom:40px">
+            <span class="section-label" data-i18n="label-contact">Kontakt</span>
+            <h2 class="section-title" style="color:#fff" data-i18n-html="cta-title-services">Gotovi Za <em style="color:var(--gold)">Popravku?</em></h2>
+            <p class="section-desc" style="color:rgba(255,255,255,0.7)" data-i18n="cta-desc">Kontaktirajte nas danas za besplatnu procenu. Odgovaramo brzo!</p>
+        </div>
+        <a href="kontakt.html" class="btn btn-primary" data-page data-i18n="nav-cta">Zakaži Termin</a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo">YU<span>DENT</span></div>
+                <p data-i18n="footer-brand-desc">Profesionalni PDR servis za ispravljanje oštećenja na karoseriji bez farbanja. Kvalitet i pouzdanost od 2010. godine.</p>
+            </div>
+            <div class="footer-links">
+                <h4 data-i18n="footer-links">LINKOVI</h4>
+                <a href="index.html" data-page data-i18n="nav-home">Početna</a>
+                <a href="o-nama.html" data-page data-i18n="nav-about">O Nama</a>
+                <a href="usluge.html" data-page data-i18n="nav-services">Usluge</a>
+                <a href="galerija.html" data-page data-i18n="nav-gallery">Galerija</a>
+                <a href="kontakt.html" data-page data-i18n="nav-contact">Kontakt</a>
+            </div>
+            <div class="footer-links">
+                <h4 data-i18n="footer-services">USLUGE</h4>
+                <a href="usluge.html" data-page data-i18n="svc1-title">Popravka Štete Od Grada</a>
+                <a href="usluge.html" data-page data-i18n="svc2-title">Ispravljanje Udubljenja</a>
+                <a href="usluge.html" data-page data-i18n="svc3-title">PDR Tehnika</a>
+                <a href="usluge.html" data-page data-i18n="svc7-title">Mobilni Servis</a>
+            </div>
+            <div class="footer-links">
+                <h4 data-i18n="footer-contact-title">KONTAKT</h4>
+                <a href="tel:+381691817117">+381 69 18 17 117</a>
+                <a href="mailto:yu_dent@yahoo.com">yu_dent@yahoo.com</a>
+                <a href="#">Sremska Mitrovica</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-i18n="footer-copyright">© 2026 YU DENT. Sva prava zadržana. | Izrađeno sa ❤️ za savršene automobile</p>
+        </div>
+    </footer>
+
+    <!-- FLOATING BUTTONS -->
+    <div class="floating-buttons">
+        <a href="https://wa.me/381691817117" class="float-btn whatsapp" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        </a>
+        <a href="tel:+381691817117" class="float-btn phone" aria-label="Pozovi">
+            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </a>
+    </div>
+
+    <script src="translations.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+

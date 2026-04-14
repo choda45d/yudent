@@ -1,0 +1,207 @@
+﻿<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kako radimo - YU DENT PDR servis. Jednostavan i transparentan proces od procene do gotovog automobila.">
+    <title>Proces | YU DENT - PDR Servis</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="inner-page">
+    <!-- PAGE TRANSITION -->
+    <div class="page-transition">
+        <div class="transition-panel"></div>
+        <div class="transition-panel"></div>
+        <div class="transition-panel"></div>
+        <div class="transition-panel"></div>
+        <div class="transition-logo">YU<span>DENT</span></div>
+    </div>
+
+    <!-- NAV -->
+    <nav id="navbar">
+        <a href="index.html" class="logo" data-page style="text-decoration:none;color:inherit">
+            <div class="logo-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2">
+                    <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                    <path d="M2 17l10 5 10-5"/>
+                    <path d="M2 12l10 5 10-5"/>
+                </svg>
+            </div>
+            YU<span>DENT</span>
+        </a>
+        <div class="nav-links">
+            <a href="index.html" data-page data-i18n="nav-home">Početna</a>
+            <a href="o-nama.html" data-page data-i18n="nav-about">O Nama</a>
+            <a href="usluge.html" data-page data-i18n="nav-services">Usluge</a>
+            <a href="galerija.html" data-page data-i18n="nav-gallery">Galerija</a>
+            <a href="proces.html" data-page data-i18n="nav-process">Proces</a>
+            <a href="kontakt.html" data-page data-i18n="nav-contact">Kontakt</a>
+            <a href="trening.html" data-page data-i18n="nav-training">Trening</a>
+        </div>
+        <div class="lang-switcher">
+            <button class="lang-btn active" data-lang="sr" title="Srpski"><img src="slike/srbflag.webp" alt="SR"></button>
+            <button class="lang-btn" data-lang="en" title="English"><img src="slike/ukflag.webp" alt="EN"></button>
+            <button class="lang-btn" data-lang="fr" title="Français"><img src="slike/franceflag.webp" alt="FR"></button>
+            <button class="lang-btn" data-lang="it" title="Italiano"><img src="slike/italyflag.webp" alt="IT"></button>
+            <button class="lang-btn" data-lang="de" title="Deutsch"><img src="slike/germanyflag.webp" alt="DE"></button>
+        </div>
+        <a href="kontakt.html" class="nav-cta" data-page data-i18n="nav-cta">Zakaži Termin</a>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="index.html" data-page data-i18n="nav-home">Početna</a>
+        <a href="o-nama.html" data-page data-i18n="nav-about">O Nama</a>
+        <a href="usluge.html" data-page data-i18n="nav-services">Usluge</a>
+        <a href="galerija.html" data-page data-i18n="nav-gallery">Galerija</a>
+        <a href="proces.html" data-page data-i18n="nav-process">Proces</a>
+        <a href="kontakt.html" data-page data-i18n="nav-contact">Kontakt</a>
+        <a href="trening.html" data-page data-i18n="nav-training">Trening</a>
+    </div>
+
+    <!-- PAGE HEADER -->
+    <div class="page-header">
+        <h1 data-i18n-html="ph-title-process">Naš <em>Proces</em></h1>
+        <p class="subtitle" data-i18n="ph-sub-process">Jednostavan i transparentan proces od početka do kraja</p>
+        <div class="breadcrumb">
+            <a href="index.html" data-page data-i18n="nav-home">Početna</a>
+            <span class="sep">›</span>
+            <span data-i18n="nav-process">Proces</span>
+        </div>
+    </div>
+
+    <!-- PROCES -->
+    <section id="proces">
+        <div class="section-header">
+            <span class="section-label" data-i18n="label-how-we-work">Kako Radimo</span>
+            <h2 class="section-title" data-i18n="title-process">Naš Proces</h2>
+            <p class="section-desc" data-i18n="process-desc">Jednostavan i transparentan proces od početka do kraja.</p>
+        </div>
+        <div class="process-grid">
+            <div class="process-step reveal">
+                <div class="process-number">01</div>
+                <h4 class="process-title" data-i18n="proc1-title">Kontaktirajte Nas</h4>
+                <p class="process-desc" data-i18n="proc1-desc">Pozovite nas ili pošaljite poruku sa slikama oštećenja putem telefona, WhatsApp-a ili emaila. Odgovaramo brzo, obično u roku od sat vremena.</p>
+            </div>
+            <div class="process-step reveal">
+                <div class="process-number">02</div>
+                <h4 class="process-title" data-i18n="proc2-title">Besplatna Procena</h4>
+                <p class="process-desc" data-i18n="proc2-desc">Dajemo vam tačnu cenu bez ikakvih obaveza. Na osnovu slika ili direktnog pregleda vozila, transparentno vas informišemo o troškovima i vremenu popravke.</p>
+            </div>
+            <div class="process-step reveal">
+                <div class="process-number">03</div>
+                <h4 class="process-title" data-i18n="proc3-title">Zakazivanje</h4>
+                <p class="process-desc" data-i18n="proc3-desc">Biramo termin koji vama najviše odgovara. Radimo fleksibilno — uključujući i vikende. Možete dovesti vozilo kod nas ili mi dolazimo kod vas.</p>
+            </div>
+            <div class="process-step reveal">
+                <div class="process-number">04</div>
+                <h4 class="process-title" data-i18n="proc4-title">Popravka</h4>
+                <p class="process-desc" data-i18n="proc4-desc">Stručno ispravljamo oštećenja u najkraćem roku koristeći profesionalne PDR alate. Većina posla se završava istog dana.</p>
+            </div>
+            <div class="process-step reveal">
+                <div class="process-number">05</div>
+                <h4 class="process-title" data-i18n="proc5-title">Kontrola Kvaliteta</h4>
+                <p class="process-desc" data-i18n="proc5-desc">Pre predaje vozila temeljno proveravamo svaki detalj. Koristimo specijalna reflektivna svetla za otkrivanje i najsitnijih nepravilnosti.</p>
+            </div>
+            <div class="process-step reveal">
+                <div class="process-number">06</div>
+                <h4 class="process-title" data-i18n="proc6-title">Predaja Vozila</h4>
+                <p class="process-desc" data-i18n="proc6-desc">Predajemo vam vozilo sa punom garancijom na izvršeni rad. Vaš auto izgleda kao nov — bez traga popravke, originalna boja sačuvana.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section style="background:var(--cream-dark);padding:80px 5%">
+        <div class="section-header">
+            <span class="section-label" data-i18n="label-faq">Pitanja</span>
+            <h2 class="section-title" data-i18n-html="title-faq">Često Postavljana <em style="color:var(--gold);font-style:normal">Pitanja</em></h2>
+        </div>
+        <div style="max-width:800px;margin:0 auto;display:flex;flex-direction:column;gap:20px">
+            <div class="service-card reveal" style="padding:30px">
+                <h3 class="service-title" style="font-size:18px;margin-bottom:10px" data-i18n="faq1-title">Da li PDR tehnika funkcioniše na svim automobilima?</h3>
+                <p class="service-desc" data-i18n="faq1-desc">PDR tehnika je pogodna za većinu modernih vozila sa metalnom karoserijom. Efikasnost zavisi od veličine i dubine oštećenja, kao i od pristupačnosti dela karoserije. Tokom besplatne procene precizno procenjujemo da li je PDR moguć u vašem slučaju.</p>
+            </div>
+            <div class="service-card reveal" style="padding:30px">
+                <h3 class="service-title" style="font-size:18px;margin-bottom:10px" data-i18n="faq2-title">Koliko dugo traje popravka?</h3>
+                <p class="service-desc" data-i18n="faq2-desc">Vreme popravke zavisi od veličine i broja oštećenja. Manja udubljenja se popravljaju za 1–2 sata. Veće štete od grada na celom vozilu mogu trajati ceo dan. U svakom slučaju, dajemo vam procenu vremena unapred.</p>
+            </div>
+            <div class="service-card reveal" style="padding:30px">
+                <h3 class="service-title" style="font-size:18px;margin-bottom:10px" data-i18n="faq3-title">Da li PDR utiče na vrednost vozila?</h3>
+                <p class="service-desc" data-i18n="faq3-desc">Naprotiv — PDR čuva vrednost vozila jer se zadržava originalna fabričke boja. Vozila sa originalnom bojom vrede više pri prodaji nego reparirani automobili. Osiguravajuće kuće i procenjivači prepoznaju PDR kao metod koji ne umanjuje vrednost.</p>
+            </div>
+            <div class="service-card reveal" style="padding:30px">
+                <h3 class="service-title" style="font-size:18px;margin-bottom:10px" data-i18n="faq4-title">Da li mogu da koristim osiguranje za PDR popravku?</h3>
+                <p class="service-desc" data-i18n="faq4-desc">Da — šteta od grada se pokriva kasko osiguranjem. Pomažemo vam sa dokumentacijom i procenom za osiguranje. Kontaktirajte nas i objasnićemo vam ceo postupak.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section style="background:var(--dark);padding:80px 5%;text-align:center;color:#fff">
+        <div class="section-header" style="margin-bottom:40px">
+            <span class="section-label" data-i18n="label-contact">Počnimo</span>
+            <h2 class="section-title" style="color:#fff" data-i18n-html="cta-title-process">Spremi Za <em style="color:var(--gold)">Popravku?</em></h2>
+            <p class="section-desc" style="color:rgba(255,255,255,0.7)" data-i18n="cta-desc">Kontaktirajte nas danas za besplatnu procenu. Odgovaramo brzo!</p>
+        </div>
+        <a href="kontakt.html" class="btn btn-primary" data-page data-i18n="nav-cta">Zakaži Termin</a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo">YU<span>DENT</span></div>
+                <p data-i18n="footer-brand-desc">Profesionalni PDR servis za ispravljanje oštećenja na karoseriji bez farbanja. Kvalitet i pouzdanost od 2010. godine.</p>
+            </div>
+            <div class="footer-links">
+                <h4 data-i18n="footer-links">LINKOVI</h4>
+                <a href="index.html" data-page data-i18n="nav-home">Početna</a>
+                <a href="o-nama.html" data-page data-i18n="nav-about">O Nama</a>
+                <a href="usluge.html" data-page data-i18n="nav-services">Usluge</a>
+                <a href="galerija.html" data-page data-i18n="nav-gallery">Galerija</a>
+                <a href="kontakt.html" data-page data-i18n="nav-contact">Kontakt</a>
+            </div>
+            <div class="footer-links">
+                <h4 data-i18n="footer-services">USLUGE</h4>
+                <a href="usluge.html" data-page data-i18n="svc1-title">Popravka Štete Od Grada</a>
+                <a href="usluge.html" data-page data-i18n="svc2-title">Ispravljanje Udubljenja</a>
+                <a href="usluge.html" data-page data-i18n="svc3-title">PDR Tehnika</a>
+                <a href="usluge.html" data-page data-i18n="svc7-title">Mobilni Servis</a>
+            </div>
+            <div class="footer-links">
+                <h4 data-i18n="footer-contact-title">KONTAKT</h4>
+                <a href="tel:+381691817117">+381 69 18 17 117</a>
+                <a href="mailto:yu_dent@yahoo.com">yu_dent@yahoo.com</a>
+                <a href="#">Sremska Mitrovica</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-i18n="footer-copyright">© 2026 YU DENT. Sva prava zadržana. | Izrađeno sa ❤️ za savršene automobile</p>
+        </div>
+    </footer>
+
+    <!-- FLOATING BUTTONS -->
+    <div class="floating-buttons">
+        <a href="https://wa.me/381691817117" class="float-btn whatsapp" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        </a>
+        <a href="tel:+381691817117" class="float-btn phone" aria-label="Pozovi">
+            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </a>
+    </div>
+
+    <script src="translations.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
