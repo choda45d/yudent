@@ -1658,4 +1658,8 @@ body.transition-leave .transition-logo {
     .training-grid {
         grid-template-columns: 1fr;
     }
+    .training-promo-grid {
+        grid-template-columns: 1fr !important;
+        gap: 40px !important;
+    }
 }
